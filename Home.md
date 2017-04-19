@@ -8,7 +8,7 @@ OOPSimpleProjectは，【見て】【触って】【改造して】をテーマ�
 
 * [スタートアップ](00_startup)
 * [Lession1:オブジェクトを視覚的に捉える](01_lesson1)
-* Lession2:オブジェクト指向に触れてみる
+* [Lession2:オブジェクト指向に触れてみる](02_lesson2)
 * Lession3:パータンを増やしてみる
 * Extra1:コードをスリムにしてみる
 
